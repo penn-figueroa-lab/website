@@ -22,6 +22,8 @@ permalink: /joining/
   go into the project): <a href="https://docs.google.com/document/d/1HELByBsrheqQf1HE0ovOlm205s52yqqfceG-tMQKzUw/edit?usp=sharing">student research projects 2026</a> (Only affiliates of University of Pennsylvania can access these documents)
 </p>
 
+<p> <strong>Applications will be evaluated over winter break.</strong> </p>
+
 <p>
   <strong>Expectations.</strong> Examples of prior MS theses reports conducted
   at the Figueroa Robotics Lab can be found
