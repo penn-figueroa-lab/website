@@ -22,9 +22,6 @@ permalink: /joining/
   go into the project): <a href="https://docs.google.com/document/d/1HELByBsrheqQf1HE0ovOlm205s52yqqfceG-tMQKzUw/edit?usp=sharing">student research projects 2026</a> (Only affiliates of University of Pennsylvania can access these documents)
 </p>
 
-<p> <strong>Applications will be evaluated over winter break.</strong> </p>
-
-<p>
   <strong>Expectations.</strong> Examples of prior MS theses reports conducted
   at the Figueroa Robotics Lab can be found
   <a href="https://drive.google.com/drive/folders/1F2duMWmEmneB5gJXJbCtb5kLIVAtL6ZU?usp=sharing">here</a>.
@@ -43,7 +40,11 @@ permalink: /joining/
   <strong>
     <span style="color: red;">DO NOT email Prof. Figueroa prior to reading the projects
     and filling in the form.</span>
-  </strong>
+</p>
+
+<p>
+  <strong>
+    <span style="color: red;">Applications for Spring 2027 will be evaluated over winter break.</span>
 </p>
 
 <p>
