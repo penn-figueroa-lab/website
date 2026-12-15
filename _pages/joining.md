@@ -15,7 +15,7 @@ permalink: /joining/
 <h2>Current Penn Master's and Undergraduate Students</h2>
 
 <p>
-  The following <strong>list of projects (available Fall 2026 &rarr; Summer 2028)</strong> can take the form of a summer research
+  The following <strong>list of projects (available Spring 2027 &rarr; Fall 2028)</strong> can take the form of a summer research
   project, fall/spring research internship (volunteer or paid),
   final project for MEAM 6230 course, independent study or master's
   theses (depending on how far and deep the student is willing to
