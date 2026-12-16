@@ -4,7 +4,6 @@ title: ""
 permalink: /joining/
 ---
 
-
 <section class="joining-wrap">
   <!-- ===== INTRO ===== -->
   <div class="rb-intro">
